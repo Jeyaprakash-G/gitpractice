@@ -1,1 +1,2 @@
 Hello from A
+Update from B
